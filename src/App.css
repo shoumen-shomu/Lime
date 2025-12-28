@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --spacing-myContainer: 1320px; 
+  --font-pop: "Poppins", sans-serif;
+}
+
+.slick-slider {
+  margin-top: 40px !important;
+}

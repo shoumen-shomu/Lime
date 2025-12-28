@@ -1,0 +1,39 @@
+.locationSlider .slick-dots{
+    bottom: -40px;
+     position: relative;
+}
+
+/* default dot */
+.locationSlider .slick-dots li button:before {
+  font-size: 12px;
+  color: #D9D9D9;     
+  opacity: 0.4;
+}
+
+/* active dot */
+.locationSlider .slick-dots li.slick-active button:before {
+  color: #00B200;     /* green */
+  opacity: 5;
+}
+
+
+.principleSlider .slick-dots{
+    bottom: -40px;
+     position: relative;
+}
+
+/* default dot */
+.principleSlider .slick-dots li button:before {
+  font-size: 12px;
+  color: #D9D9D9;     
+  opacity: 0.4;
+}
+
+/* active dot */
+.principleSlider .slick-dots li.slick-active button:before {
+  color: #00B200;     /* green */
+  opacity: 5;
+}
+
+
+
